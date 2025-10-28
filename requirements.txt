@@ -1,0 +1,20 @@
+# Core dependencies
+python-dotenv==1.0.0
+yt-dlp==2023.12.30
+
+# Audio processing
+pydub==0.25.1
+
+# Whisper for transcription
+openai-whisper==20231117
+torch==2.1.2
+torchaudio==2.1.2
+
+# LLM APIs
+openai==1.10.0
+google-generativeai==0.3.2
+anthropic==0.18.1
+
+# Utilities
+requests==2.31.0
+tqdm==4.66.1
